@@ -1,0 +1,1 @@
+Wiki: https://juntos-organization.gitbook.io/create-cobblemon-potion-wiki/
